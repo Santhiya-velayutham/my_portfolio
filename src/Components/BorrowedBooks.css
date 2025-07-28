@@ -1,0 +1,65 @@
+.borrowed-books {
+    background: #f4f6fc;
+    min-height: 100vh;
+    font-size: 2rem;
+    padding-top: 110px;
+  }
+  
+  /* Table styling */
+  .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+  }
+  
+  .custom-datatable {
+    width: 100%;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Table headers */
+  .rdt_TableHeadRow {
+    background-color: #4f74f9 !important;
+    color: white !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    text-align: center;
+  }
+  
+  /* Row data */
+  .rdt_TableRow {
+    font-size: 14px !important;
+    color: #222 !important;
+    text-align: center;
+  }
+  
+  /* Zebra stripe rows */
+  .rdt_TableRow:nth-child(even) {
+    background-color: #f0f4ff !important;
+  }
+  
+  /* Back button */
+  #back {
+    padding: 8px 20px;
+    font-weight: 500;
+    border-radius: 12px;
+  }
+  
+  /* Responsive tweaks */
+  @media (max-width: 768px) {
+    .rdt_TableCol,
+    .rdt_TableCell {
+      font-size: 13px !important;
+      padding: 6px 4px !important;
+      white-space: normal;
+      text-align: center;
+    }
+  
+    .borrowed-books h2 {
+      font-size: 1.2rem;
+      padding: 12px;
+      text-align: center;
+    }
+  }
+  

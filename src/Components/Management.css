@@ -1,0 +1,324 @@
+/* ✅ General Styling */
+.management-data {
+  background-image: url('../Images/digital.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin-top: 50px;
+  color: hsl(0, 33%, 98%);
+  padding: 20px;
+  font-size: 22px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', sans-serif;
+}
+
+/* ✅ Button Base */
+.common-btn,
+.lookup-btn,
+.view-borrowed-btn,
+.logout-btn,
+.create-btn,
+.borrow-btn,
+.return-btn,
+.submit-btn {
+  white-space: nowrap;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  align-items: center;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+/* ✅ Small Action Buttons (Edit/Delete) */
+.action-btn {
+  font-size: 0.9rem;
+  padding: 6px 10px;
+  max-width: 100px;
+  border-radius: 8px;
+}
+.edit-btn {
+  background-color: #17a2b8;
+  color: white;
+}
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* ✅ Responsive Button Layout */
+.logout-section {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+/* ✅ Individual Button Styles */
+.lookup-btn {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+}
+.lookup-btn:hover {
+  background: linear-gradient(135deg, #45a049, #4CAF50);
+}
+
+.view-borrowed-btn {
+  background: linear-gradient(135deg, #007BFF, #0056b3);
+}
+.view-borrowed-btn:hover {
+  background: linear-gradient(135deg, #0056b3, #007BFF);
+}
+
+.logout-btn {
+  background-color: #dc3545;
+}
+.logout-btn:hover {
+  background-color: #c82333;
+}
+
+.create-btn {
+  background-color: darkorange;
+}
+.create-btn:hover {
+  background-color: #e69500;
+}
+
+.borrow-btn {
+  background-color: #007bff !important;
+}
+.borrow-btn:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.return-btn {
+  background-color: #28a745 !important;
+}
+.return-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.submit-btn {
+  background-color: #0cf387;
+}
+
+/* ✅ Table Buttons Group */
+.action-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* ✅ Form Styling */
+.form-control {
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+
+/* ✅ Cards */
+.lookup-card,
+.card {
+  border-radius: 1rem;
+  background-color: var(--bs-light);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+.lookup-card:hover,
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* ✅ Data Table */
+.data-table {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.dataTable {
+  font-size: 16px;
+  color: #333;
+}
+.dataTable thead {
+  background-color: #007bff;
+  color: white;
+  font-size: 18px;
+}
+.dataTable tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* ✅ React DataTable Styling */
+.rdt_TableHeadRow {
+  background-color: #98b3e9 !important;
+  color: rgb(23, 7, 245) !important;
+  font-size: 18px !important;
+  font-weight: bold;
+}
+.rdt_TableRow {
+  font-size: 16px !important;
+  color: #333 !important;
+}
+.rdt_TableRow:nth-child(even) {
+  background-color: #f8f9fa;
+}
+.rdt_TableCell {
+  font-size: 16px !important;
+  color: #0f0e0e !important;
+}
+
+/* ✅ Status Badges */
+.status-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  min-width: 100px;
+}
+.status-badge.available {
+  background-color: #d4edda;
+  color: #155724;
+}
+.status-badge.borrowed {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* ✅ Section Title */
+.library-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #d30bfc;
+  margin: 0;
+  text-align: center;
+}
+.library-icon {
+  font-size: 2.2rem;
+  animation: bounce 1.5s infinite;
+}
+.library-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+  padding-top: 20px;
+  margin: 2rem auto 1.5rem auto;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+  .edit-btn,
+  .delete-btn,
+  .logout-btn {
+      font-size: 0.85rem;
+      padding: 8px 12px;
+  }
+
+  .action-btn-group {
+      flex-direction: row;
+      justify-content: center;
+      gap: 6px;
+  }
+
+  .status-badge {
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      min-width: 90px;
+  }
+  
+
+  .library-title {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .logout-section {
+      justify-content: center;
+      gap: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .library-title {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .logout-btn {
+      font-size: 0.8rem;
+      max-width: 100%;
+      padding: 6px 10px;
+      margin-top: 10px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+      font-size: 0.8rem;
+      max-width: 100%;
+      padding: 6px 10px;
+  }
+
+  .action-btn-group {
+      flex-direction: column;
+      gap: 6px;
+      align-items: center;
+  }
+}
+
+/* ✅ Background Section */
+.full-bg {
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #2a4a69;
+}
+
+/* ✅ Animations */
+@keyframes fadeIn {
+  0% {
+      opacity: 0;
+      transform: translateY(-20px);
+  }
+  100% {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+      transform: translateY(0);
+  }
+  50% {
+      transform: translateY(-8px);
+  }
+}
+
+/* ✅ Icon Styling */
+.small-icon {
+  font-size: 1rem;
+  vertical-align: middle;
+  transition: transform 0.2s ease-in-out;
+}
+.small-icon:hover {
+  transform: rotate(360deg);
+}
+
+/* ✅ Table Wrapper */
+.table-responsive-wrapper {
+  overflow-x: auto;
+  padding-bottom: 20px;
+  width: 100%;
+}
